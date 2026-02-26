@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Smart Bottle App</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="app-container">̥
+            <h1>Smart Bottle</h1>
+            <p>Goal: <span d="goal">2000</span>ml</p>
+            <div class="bottle">
+                <div class="water" id="water-level"></div>
+            </div>̥
+            <h2 id="current-intake">0ml</h2>
+            <div class="controls">
+                <button onclick="addWater(250)">+250ml</button>
+                <button onclick="addWater(500)">+500ml</button>
+                <button class="reset" onclick="resetWater()">Reset</button>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
